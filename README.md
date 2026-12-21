@@ -195,22 +195,6 @@ The application should clarify which income basis is being used if the user's fi
 - Show a visible loading state while the assistant responds, and present recoverable errors clearly.
 - Keep the chat usable on mobile as well as desktop.
 
-## Configuration and privacy
-
-Keep credentials out of source control. Configure at least:
-
-```text
-OPENROUTER_API_KEY=...
-OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
-OPENROUTER_MODEL=...
-OPENROUTER_VISION_MODEL=...
-HF_TOKEN=...
-HF_HOME=<optional cache path; Render uses /var/data/huggingface>
-API_BASE_URL=https://<your-render-service>.onrender.com
-CORS_ALLOWED_ORIGINS=https://<your-site>.netlify.app
-```
-
-The exact model identifiers are deployment choices. `HF_TOKEN` is a backend-only secret and optional when downloading the public embedding model. The browser keeps conversation history only in memory for the active page; the server does not persist chats. Avoid logging sensitive user-entered financial details. Chat messages and retrieved context are sent to OpenRouter for answer generation. Source PDFs are processed locally; only selected rendered pages are sent to the vision model during the one-time summary process.
 
 ## Suggested implementation structure
 
