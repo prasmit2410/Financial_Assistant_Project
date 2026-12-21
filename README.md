@@ -228,7 +228,7 @@ netlify.toml
 render.yaml
 ```
 
-For deployment steps, see [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md). For the Cloud Run free-tier alternative, see [FREE_DEPLOYMENT_GUIDE.md](./FREE_DEPLOYMENT_GUIDE.md).
+
 
 ## Validation checklist
 
@@ -243,3 +243,8 @@ For deployment steps, see [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md). For the 
 ## Scope and limitations
 
 The assistant is intended for general financial education based on the two supplied documents. It is not a substitute for a qualified financial counselor or legal professional, does not verify a user's credit report or account details, and should direct users to appropriate official resources when the documents do not address their situation.
+
+
+## LINK FOR THE CHATBOT
+
+[LINK HERE](https://finassistme.netlify.app/)
