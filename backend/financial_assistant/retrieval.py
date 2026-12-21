@@ -10,9 +10,15 @@ import numpy as np
 
 from financial_assistant.config import Settings
 
+EMBEDDING_BACKEND = "fastembed"
+
 
 class IndexNotReadyError(RuntimeError):
     """Raised when the persisted document index is missing or incompatible."""
+
+
+class EmbeddingModelError(RuntimeError):
+    """Raised when the local embedding model cannot produce a vector."""
 
 
 class Embedder(Protocol):
@@ -60,30 +66,66 @@ class SearchResult:
         return asdict(self)
 
 
-class LocalSentenceEmbedder:
-    def __init__(
-        self,
-        model_name: str,
-        token: str = "",
-        cache_folder: Path | None = None,
-    ) -> None:
-        from sentence_transformers import SentenceTransformer
+class FastEmbedTextEmbedder:
+    _BATCH_SIZE = 8
 
-        self._model = SentenceTransformer(
-            model_name,
-            device="cpu",
-            token=token or None,
-            cache_folder=str(cache_folder) if cache_folder else None,
-        )
+    def __init__(self, model_name: str) -> None:
+        try:
+            from fastembed import TextEmbedding
+        except ImportError as exc:
+            raise EmbeddingModelError(
+                "FastEmbed is not installed. Install the project dependencies from "
+                "requirements.txt."
+            ) from exc
+
+        cache_dir = Path.home() / ".cache" / "fastembed"
+        try:
+            self._model = TextEmbedding(
+                model_name=model_name,
+                cache_dir=str(cache_dir),
+                threads=1,
+            )
+        except (OSError, RuntimeError, ValueError) as exc:
+            raise EmbeddingModelError(
+                f"Could not load local embedding model {model_name!r}: {exc}"
+            ) from exc
 
     def encode(self, texts: list[str]) -> np.ndarray:
-        vectors = self._model.encode(
-            texts,
-            convert_to_numpy=True,
-            normalize_embeddings=True,
-            show_progress_bar=False,
-        )
-        return np.asarray(vectors, dtype=np.float32)
+        if not texts:
+            return np.empty((0, 0), dtype=np.float32)
+
+        try:
+            vectors = np.asarray(
+                list(
+                    self._model.embed(
+                        texts,
+                        batch_size=self._BATCH_SIZE,
+                        parallel=1,
+                    )
+                ),
+                dtype=np.float32,
+            )
+        except (OSError, RuntimeError, TypeError, ValueError) as exc:
+            raise EmbeddingModelError(
+                "The local embedding model failed while creating vectors."
+            ) from exc
+
+        if (
+            vectors.ndim != 2
+            or vectors.shape[0] != len(texts)
+            or vectors.shape[1] == 0
+            or not np.isfinite(vectors).all()
+        ):
+            raise EmbeddingModelError(
+                "The local embedding model returned an invalid vector matrix."
+            )
+
+        norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+        if not np.isfinite(norms).all() or np.any(norms == 0):
+            raise EmbeddingModelError(
+                "The local embedding model returned a vector with an invalid norm."
+            )
+        return vectors / norms
 
 
 class Retriever:
@@ -125,6 +167,18 @@ class Retriever:
                 "The index was built with a different embedding model. "
                 "Rebuild it with the configured EMBEDDING_MODEL."
             )
+        indexed_backend = metadata.get("embedding_backend")
+        if indexed_backend is None:
+            raise IndexNotReadyError(
+                "The saved FAISS index predates the local FastEmbed model. Rebuild "
+                "it with `python -m financial_assistant.ingestion` from the backend "
+                "directory; old vectors cannot be reused."
+            )
+        if indexed_backend != EMBEDDING_BACKEND:
+            raise IndexNotReadyError(
+                "The index was built with a different embedding backend. Rebuild it "
+                "with the configured local FastEmbed model."
+            )
 
         try:
             index = faiss.read_index(str(index_path))
@@ -147,11 +201,7 @@ class Retriever:
         return cls(
             index=index,
             chunks=chunks,
-            embedder=LocalSentenceEmbedder(
-                settings.embedding_model,
-                token=settings.huggingface_token,
-                cache_folder=settings.hf_cache_dir,
-            ),
+            embedder=FastEmbedTextEmbedder(settings.embedding_model),
             min_score=settings.min_retrieval_score,
         )
 
@@ -193,6 +243,7 @@ def save_index(
     chunks: list[DocumentChunk],
     index_dir: Path,
     embedding_model: str,
+    embedding_backend: str = EMBEDDING_BACKEND,
 ) -> None:
     index_dir.mkdir(parents=True, exist_ok=True)
     index_path = index_dir / "financial.faiss"
@@ -204,8 +255,9 @@ def save_index(
     temporary_metadata_path.write_text(
         json.dumps(
             {
-                "version": 1,
+                "version": 3,
                 "embedding_model": embedding_model,
+                "embedding_backend": embedding_backend,
                 "chunks": [chunk.to_dict() for chunk in chunks],
             },
             ensure_ascii=False,

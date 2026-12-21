@@ -9,7 +9,8 @@ import fitz
 from financial_assistant.config import Settings
 from financial_assistant.retrieval import (
     DocumentChunk,
-    LocalSentenceEmbedder,
+    FastEmbedTextEmbedder,
+    EMBEDDING_BACKEND,
     save_index,
 )
 
@@ -121,7 +122,7 @@ def build_index(settings: Settings) -> int:
     if not chunks:
         raise ValueError("No readable PDF text or figure summaries were found.")
 
-    embedder = LocalSentenceEmbedder(settings.embedding_model)
+    embedder = FastEmbedTextEmbedder(settings.embedding_model)
     vectors = embedder.encode([chunk.text for chunk in chunks])
     if vectors.ndim != 2 or vectors.shape[0] != len(chunks):
         raise ValueError("The embedding model returned an invalid document matrix.")
@@ -132,7 +133,13 @@ def build_index(settings: Settings) -> int:
     faiss.normalize_L2(vectors)
     index = faiss.IndexFlatIP(vectors.shape[1])
     index.add(vectors)
-    save_index(index, chunks, settings.index_dir, settings.embedding_model)
+    save_index(
+        index,
+        chunks,
+        settings.index_dir,
+        settings.embedding_model,
+        EMBEDDING_BACKEND,
+    )
     return len(chunks)
 
 

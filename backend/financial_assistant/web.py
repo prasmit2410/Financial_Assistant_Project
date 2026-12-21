@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 from typing import Any
 
@@ -8,11 +9,14 @@ from flask import Flask, Response, jsonify, request, send_from_directory
 from financial_assistant.agent import (
     AgentConfigurationError,
     AgentRequestError,
-    AgentUnavailableError,
     FinancialAssistant,
 )
 from financial_assistant.config import Settings
-from financial_assistant.retrieval import IndexNotReadyError
+from financial_assistant.retrieval import (
+    EMBEDDING_BACKEND,
+    EmbeddingModelError,
+    IndexNotReadyError,
+)
 
 _MAX_MESSAGE_LENGTH = 4000
 _MAX_HISTORY_ITEMS = 12
@@ -92,10 +96,20 @@ def create_app(
 
     @app.get("/healthz")
     def health() -> tuple[Any, int]:
-        index_ready = (
-            (active_settings.index_dir / "financial.faiss").is_file()
-            and (active_settings.index_dir / "metadata.json").is_file()
-        )
+        index_path = active_settings.index_dir / "financial.faiss"
+        metadata_path = active_settings.index_dir / "metadata.json"
+        index_ready = index_path.is_file() and metadata_path.is_file()
+        if index_ready:
+            try:
+                metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                index_ready = False
+            else:
+                index_ready = (
+                    isinstance(metadata, dict)
+                    and metadata.get("embedding_model") == active_settings.embedding_model
+                    and metadata.get("embedding_backend") == EMBEDDING_BACKEND
+                )
         return jsonify(
             status="ok" if index_ready else "needs_ingestion",
             index_ready=index_ready,
@@ -123,7 +137,7 @@ def create_app(
             result = active_assistant.respond(message, history)
         except AgentConfigurationError as exc:
             return jsonify(error=str(exc)), 503
-        except AgentUnavailableError as exc:
+        except EmbeddingModelError as exc:
             return jsonify(error=str(exc)), 503
         except AgentRequestError as exc:
             return jsonify(error=str(exc)), 502

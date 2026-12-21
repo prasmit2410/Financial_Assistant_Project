@@ -1,11 +1,11 @@
-import builtins
+import json
 from dataclasses import replace
-import os
 from pathlib import Path
 from types import SimpleNamespace
 
 from financial_assistant.agent import FinancialAssistant
 from financial_assistant.config import Settings
+from financial_assistant.retrieval import EMBEDDING_BACKEND
 from financial_assistant.web import create_app
 
 
@@ -16,9 +16,7 @@ def make_settings(tmp_path: Path) -> Settings:
         source_pdfs_dir=tmp_path,
         figure_summaries_dir=tmp_path / "figures",
         index_dir=tmp_path / "index",
-        hf_cache_dir=tmp_path / "hf-cache",
         embedding_model="test-model",
-        huggingface_token="",
         openrouter_api_key="test-key",
         openrouter_model="provider/model",
         openrouter_vision_model="provider/vision",
@@ -77,6 +75,42 @@ def test_backend_root_describes_api(tmp_path: Path) -> None:
     assert response.json["chat"] == "/api/chat"
 
 
+def test_health_requires_index_from_configured_embedding_backend(
+    tmp_path: Path,
+) -> None:
+    settings = make_settings(tmp_path)
+    settings.index_dir.mkdir()
+    (settings.index_dir / "financial.faiss").touch()
+    metadata_path = settings.index_dir / "metadata.json"
+    metadata_path.write_text(
+        json.dumps(
+            {
+                "embedding_model": settings.embedding_model,
+                "embedding_backend": EMBEDDING_BACKEND,
+            }
+        ),
+        encoding="utf-8",
+    )
+    app = create_app(settings, StubAssistant())
+
+    ready = app.test_client().get("/healthz")
+    assert ready.status_code == 200
+    assert ready.json["index_ready"] is True
+
+    metadata_path.write_text(
+        json.dumps(
+            {
+                "embedding_model": settings.embedding_model,
+                "embedding_backend": "hosted",
+            }
+        ),
+        encoding="utf-8",
+    )
+    stale = app.test_client().get("/healthz")
+    assert stale.status_code == 503
+    assert stale.json["index_ready"] is False
+
+
 def test_local_mode_serves_chat_ui_and_same_origin_api_config(tmp_path: Path) -> None:
     app = create_app(make_settings(tmp_path), StubAssistant(), serve_frontend=True)
     client = app.test_client()
@@ -120,29 +154,3 @@ def test_chat_reports_missing_openrouter_key(tmp_path: Path) -> None:
     )
     assert response.status_code == 503
     assert "OPENROUTER_API_KEY" in response.json["error"]
-
-
-def test_chat_reports_underlying_crewai_import_error(
-    monkeypatch,
-    tmp_path: Path,
-) -> None:
-    settings = make_settings(tmp_path)
-    assistant = FinancialAssistant(settings)
-    original_import = builtins.__import__
-    monkeypatch.delenv("CREWAI_TRACING_ENABLED", raising=False)
-
-    def broken_crewai_import(name, *args, **kwargs):
-        if name == "crewai":
-            raise ImportError("incompatible OpenTelemetry version")
-        return original_import(name, *args, **kwargs)
-
-    monkeypatch.setattr(builtins, "__import__", broken_crewai_import)
-    app = create_app(settings, assistant)
-    response = app.test_client().post(
-        "/api/chat",
-        json={"message": "How can I manage debt?"},
-    )
-
-    assert response.status_code == 503
-    assert "incompatible OpenTelemetry version" in response.json["error"]
-    assert os.environ["CREWAI_TRACING_ENABLED"] == "false"

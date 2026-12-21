@@ -24,8 +24,6 @@ class Settings:
     figure_summaries_dir: Path
     index_dir: Path
     embedding_model: str
-    huggingface_token: str
-    hf_cache_dir: Path
     openrouter_api_key: str
     openrouter_model: str
     openrouter_vision_model: str
@@ -57,15 +55,10 @@ class Settings:
                 os.getenv("FAISS_INDEX_DIR", "data/index"),
                 root / "data" / "index",
             ),
-            hf_cache_dir=_resolve_path(
-                os.getenv("HF_HOME", ""),
-                Path.home() / ".cache" / "huggingface",
-            ),
             embedding_model=os.getenv(
                 "EMBEDDING_MODEL",
                 "sentence-transformers/all-MiniLM-L6-v2",
             ),
-            huggingface_token=os.getenv("HF_TOKEN", "").strip(),
             openrouter_api_key=os.getenv("OPENROUTER_API_KEY", "").strip(),
             openrouter_model=os.getenv(
                 "OPENROUTER_MODEL",

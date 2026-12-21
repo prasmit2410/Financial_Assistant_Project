@@ -2,7 +2,7 @@
 
 A conversational financial education assistant that answers questions about debt and credit using the supplied CFPB documents. It retrieves relevant passages before answering and can calculate simple financial metrics, such as a debt-to-income ratio.
 
-> **Project status:** The Flask API and separate static frontend are implemented. The frontend is prepared for Netlify, and `render.yaml` configures the backend for Render. A working `OPENROUTER_API_KEY` is required for live assistant responses and figure summaries.
+> **Project status:** The Flask API and separate static frontend are implemented. The frontend is prepared for Netlify, and `render.yaml` configures the backend for Render. Live chat requires `OPENROUTER_API_KEY`; embeddings run locally and do not require a Hugging Face token or paid inference credits.
 
 ## Knowledge sources
 
@@ -28,11 +28,10 @@ These are educational resources, not personalized financial, legal, tax, or cred
 Browser
   └── Netlify static chat UI
         └── Render Flask API (`/api/chat`)
-              └── CrewAI assistant / tool selection
-              ├── Financial document search
-              │     └── Local embeddings → FAISS index → retrieved passages
-              ├── Calculator
-              └── OpenRouter chat model → grounded response
+              ├── FastEmbed / ONNX Runtime → local query embedding
+              ├── FAISS index → retrieved passages
+              ├── Safe calculator
+              └── OpenRouter chat completion → grounded response
 ```
 
 ### Technology choices
@@ -41,88 +40,20 @@ Browser
 |---|---|---|
 | Frontend | Static HTML, CSS, JavaScript on Netlify | Chat UI and browser-held conversation history |
 | Backend | Python, Flask on Render | API, health check, and CORS allow-list |
-| Agent orchestration | CrewAI | Decide whether to search documents, calculate, or use both tools |
-| LLM endpoint | OpenRouter | Tool-aware reasoning and final response generation |
-| Embeddings | Local `sentence-transformers` model (for example, `all-MiniLM-L6-v2`) | Convert document chunks and user queries into vectors |
+| Assistant logic | Direct Python flow and OpenAI-compatible function calling | Retrieve relevant passages and use the safe calculator without an orchestration framework |
+| LLM endpoint | OpenRouter | Grounded answer generation and calculator tool selection |
+| Embeddings | FastEmbed with ONNX Runtime (`all-MiniLM-L6-v2`) | Create query and ingestion vectors locally using a quantized model |
 | Vector store | FAISS, persisted locally | Similarity search over text and figure summaries |
 | PDF processing | PyMuPDF | Extract page text and render pages/figure regions for review |
 
-Using local embeddings and FAISS keeps the searchable index on the backend machine. OpenRouter is used for LLM requests; select a vision-capable model for the one-time figure-description step. The configured Hugging Face model is public, so `HF_TOKEN` is optional for basic downloads; setting a read token supports authenticated downloads, higher Hub rate limits, or private/gated models. Store credentials only in the backend's environment, never in the frontend.
+The FAISS index and embedding inference both run locally in the backend. FastEmbed uses a quantized ONNX version of `all-MiniLM-L6-v2`; the model files are downloaded from the public Hugging Face Hub on first use, but user questions and document text are not sent there. This removes the paid embedding API dependency and avoids PyTorch. The download requires network access once per fresh machine/deployment; local CPU and memory are still required. OpenRouter remains the external service for chat generation and one-time figure summaries, so its usage may have separate charges.
 
-## Local setup (Windows PowerShell)
 
-Use Python 3.13 and install the backend dependencies in a virtual environment from the project root:
 
-```powershell
-py -3.13 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-Copy-Item .env.example .env
-```
 
-The root `app.py` automatically relaunches with `.venv` when run directly, so the local command below uses the project's dependencies even if another Python is first on `PATH`. Select `.venv` as the Python interpreter in VS Code as well. This avoids mixing the project's CrewAI/OpenTelemetry dependencies with packages from a global Anaconda environment.
+## Backend memory and local embeddings
 
-Set `OPENROUTER_API_KEY` in `.env`; optionally set `HF_TOKEN` to a Hugging Face read token. The configured OpenRouter model IDs are full catalog IDs (for example, `openai/gpt-4o-mini`). The selected vision model must support image input.
-
-If you have not created the FAISS index yet, do this one-time setup from the project root:
-
-```powershell
-Set-Location backend
-python -m financial_assistant.ingestion
-Set-Location ..
-```
-
-After setup, checking the chatbot takes one terminal command:
-
-```powershell
-python app.py
-```
-
-Open `http://127.0.0.1:5000`. When `app.py` is run directly, Flask serves both the local UI and API; the frontend calls the API on the same origin. The first embedding-model load downloads the model from Hugging Face to `HF_HOME`. The deployed backend remains API-only; Netlify serves the production frontend.
-
-## Deployment
-
-### Netlify frontend
-
-Deploy the repository to Netlify using the included [netlify.toml](./netlify.toml). The build uses `frontend` as its base directory, runs the standard-library `build.py` script, and publishes `frontend/dist`.
-
-In the Netlify site environment variables, set:
-
-```text
-API_BASE_URL=https://<your-render-service>.onrender.com
-```
-
-The build writes this public API base URL into the generated frontend configuration. It is not a secret. The frontend bundle contains no OpenRouter or Hugging Face credentials. Re-deploy the Netlify site after changing the value.
-
-### Render backend
-
-Create the Render service from the included [render.yaml](./render.yaml), or use it as the dashboard configuration reference. It builds from the repository root, installs the root `requirements.txt` (which includes `backend/requirements.txt`), starts the root `app.py` with one Gunicorn worker, and checks `/healthz`. The FAISS index and source PDFs are packaged under `backend/data/`.
-
-Set these backend environment variables in Render:
-
-```text
-OPENROUTER_API_KEY=<your OpenRouter key>
-HF_TOKEN=<optional Hugging Face read token>
-CORS_ALLOWED_ORIGINS=https://<your-site>.netlify.app,https://<your-custom-domain>
-```
-
-Use the exact Netlify site/custom-domain origins (scheme and hostname, no path). Keep `OPENROUTER_API_KEY` and `HF_TOKEN` exclusively in Render's backend environment or local `.env`; never add them to Netlify variables or frontend files.
-
-The Render configuration uses a 1 CPU / 2 GB RAM service and a 1 GB persistent disk mounted at `/var/data` for the Hugging Face model cache. This is a paid configuration. If you change the cache location, make sure it remains inside the persistent disk mount. Do not select a free service while retaining this disk configuration.
-
-## Is Render a good fit for the embedding model?
-
-For this project, Render can host the backend, but the free tier is a poor fit for local transformer inference:
-
-- The Hugging Face repository's PyTorch `model.safetensors` checkpoint is **90,868,376 bytes (~91 MB)**. The runtime also downloads tokenizer/config files, installs PyTorch and Sentence Transformers, and loads the model into RAM; the checkpoint size alone is not the memory requirement.
-- Render currently lists **512 MB RAM** for a free web service and **2 GB RAM** for its 1 CPU paid plan (listed at **$25/month**). The 512 MB instance is likely to run out of memory during dependency/model load or inference. Start with the configured 2 GB plan and watch Render's memory metrics; for concurrent requests or headroom, test a 4 GB plan.
-- Free Render web services have an ephemeral filesystem and cannot use persistent disks. The embedding cache may be downloaded again after spin-down/redeploy. Paid web services support persistent disks; this configuration mounts one for the Hugging Face cache. The FAISS index itself is small and included with the backend.
-- The configured 1 GB persistent disk adds about **$0.25/month** at current published rates. Confirm [Render service and disk pricing](https://render.com/pricing) before deploying. Initial model download and cold startup can also add latency.
-
-These are current published figures, not a quote; see Render's [free-tier limits](https://render.com/docs/free) and [persistent disk documentation](https://render.com/docs/disks) before choosing a plan.
-
-**Recommendation:** Render is reasonable for a low-traffic prototype using this small model on a paid 2 GB instance, with one worker and a persistent cache. Do a real deployment and monitor peak memory before relying on it. If minimizing service RAM/cold starts is more important, use a hosted embedding inference endpoint instead of downloading and loading PyTorch on Render; that introduces inference costs/network dependency and means retrieval embeddings are no longer wholly local to the backend.
+FastEmbed uses quantized ONNX Runtime rather than PyTorch/Sentence Transformers and performs inference on the backend CPU. This has no per-embedding API charge, but consumes local CPU and RAM. Monitor Render memory and startup time after deployment; the app is configured for one worker and a single embedding thread.
 
 ## Document ingestion and indexing
 
@@ -140,8 +71,8 @@ Run ingestion when the PDFs or their processing configuration change, not for ea
    Include the source PDF, page number, and figure identifier in the file, and review the description for accuracy. Keep these files as durable ingestion inputs so routine re-indexing can reuse them without another vision-model request.
 4. Split extracted document text into overlapping chunks (a starting point is approximately 500–800 tokens with 80–120 tokens of overlap). Keep metadata such as `source`, `page`, and `chunk_id`.
 5. Treat each figure-summary file as additional retrievable text. Store its `figure_id`, `source`, and `page` metadata with its embedding.
-6. Embed the document chunks and figure summaries with the same embedding model, then build and persist a local FAISS index and its corresponding metadata.
-7. Rebuild the index when the source PDFs, figure descriptions, or embedding model change. Keep the model name and ingestion settings alongside the index so it can be reproduced.
+6. Embed the document chunks and figure summaries through the configured Hugging Face Inference Provider, then build and persist a local FAISS index and its metadata. This uses the HF token and may incur inference usage.
+7. Rebuild the index when the source PDFs, figure descriptions, embedding model, or embedding provider change. The backend verifies that the saved index's model/provider match runtime configuration.
 
 Suggested data layout:
 
@@ -168,14 +99,13 @@ python -m financial_assistant.ingestion
 
 Existing summaries for the same source and page are reused. Pass `--force` only when intentionally regenerating them in place. The rendered page is sent to OpenRouter for this one-time step; summaries remain local and become searchable when the FAISS index is built.
 
-## Chat and agent workflow
+## Chat and retrieval workflow
 
 1. Accept a user message and the relevant conversation history.
-2. Have the CrewAI assistant select the document-search tool, calculator tool, or both. Questions about debt and credit generally require document search; questions asking for arithmetic require calculation.
-3. For document search, embed the question, retrieve the most relevant chunks from FAISS, and pass those passages and their citations to the LLM.
-4. For calculations, parse only supported arithmetic expressions using a safe calculator implementation; do not evaluate arbitrary Python. Explain the equation and the values used.
-5. Generate a concise answer using retrieved passages and/or the computed result. Cite source document and page when available. If retrieval does not provide adequate support, say so and ask a useful follow-up when appropriate.
-6. Return the answer to the same conversation so the user can continue naturally.
+2. Embed the user's question locally through FastEmbed, retrieve the most relevant chunks from FAISS, and pass the passages and citations to the LLM.
+3. Use OpenRouter function calling for arithmetic; evaluate only supported expressions using the safe calculator, never arbitrary Python.
+4. Generate a concise answer using retrieved passages and/or the computed result. Cite source document and page when available. If retrieval does not provide adequate support, say so and ask a useful follow-up when appropriate.
+5. Return the answer to the same conversation so the user can continue naturally.
 
 Example calculation:
 

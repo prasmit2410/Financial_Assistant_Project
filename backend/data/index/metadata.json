@@ -1,6 +1,7 @@
 {
-  "version": 1,
+  "version": 3,
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_backend": "fastembed",
   "chunks": [
     {
       "text": "Your Money, Your Goals Debt getting in your way? Get a handle on it. Bureau of Consumer Financial Protection",
