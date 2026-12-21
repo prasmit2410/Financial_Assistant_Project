@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: financial-assistant-api
+    runtime: python
+    plan: 1c-2g
+    buildCommand: pip install --no-cache-dir -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /healthz
+    disk:
+      name: model-cache
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: HF_HOME
+        value: /var/data/huggingface
+      - key: SOURCE_PDFS_DIR
+        value: data/source_pdfs
+      - key: FIGURE_SUMMARIES_DIR
+        value: data/figure_summaries
+      - key: FAISS_INDEX_DIR
+        value: data/index
+      - key: OPENROUTER_BASE_URL
+        value: https://openrouter.ai/api/v1
+      - key: OPENROUTER_MODEL
+        value: openai/gpt-4o-mini
+      - key: OPENROUTER_VISION_MODEL
+        value: openai/gpt-4o-mini
+      - key: HF_TOKEN
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false

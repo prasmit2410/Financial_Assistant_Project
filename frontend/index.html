@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ask questions about debt and credit using a source-grounded financial education assistant.">
+    <title>Financial Support Assistant</title>
+    <link rel="stylesheet" href="./static/css/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">FINANCIAL EDUCATION</p>
+          <h1>Financial Support Assistant</h1>
+          <p class="intro">Get clear answers about debt and credit, grounded in the provided CFPB guides.</p>
+        </div>
+        <button class="new-chat" id="new-chat" type="button">New chat</button>
+      </header>
+
+      <section class="chat-card" aria-label="Chat with the financial support assistant">
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="message assistant-message welcome-message">
+            <div class="message-label">Assistant</div>
+            <p>Hi. Ask me about managing debt, credit reports, or credit-building. I can also help with basic calculations.</p>
+          </article>
+        </div>
+
+        <div class="suggestions" id="suggestions">
+          <button type="button" class="suggestion">How can I prioritize my debts?</button>
+          <button type="button" class="suggestion">What should I do about an error on my credit report?</button>
+          <button type="button" class="suggestion">Calculate my debt-to-income ratio</button>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="message-input">Your question</label>
+          <textarea id="message-input" name="message" rows="1" maxlength="4000" placeholder="Type a question about debt or credit..." required></textarea>
+          <button id="send-button" type="submit">Send</button>
+        </form>
+        <p class="disclaimer">General financial education only—not personalized financial or legal advice.</p>
+      </section>
+    </main>
+    <script src="./config.js"></script>
+    <script src="./static/js/chat.js" defer></script>
+  </body>
+</html>

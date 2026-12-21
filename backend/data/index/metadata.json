@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks": [
+    {
+      "text": "Your Money, Your Goals Debt getting in your way? Get a handle on it. Bureau of Consumer Financial Protection",
+      "source": "policy_01.pdf",
+      "page": 1,
+      "chunk_id": "policy_01-p1-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "About the Bureau The Bureau of Consumer Financial Protection regulates the offering and provision of consumer financial products and services under the Federal consumer financial laws, and educates and empowers consumers to make better informed financial decisions. Learn more at consumerfinance.gov Bureau of Consumer Financial Protection",
+      "source": "policy_01.pdf",
+      "page": 2,
+      "chunk_id": "policy_01-p2-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS PRIORITIZING DEBT PAYMENTS DEBT ACTION PLAN Which debts do I prioritize in tight months? What debts do I owe? DEALING WITH DEBT COLLECTORS CREDIT REPORT How do I respond to a debt collector? RESOURCE CARDS STUDENT LOAN CHECKLIST How do I deal with my student loans? Who else can I turn to for help? What can I do to reach my goals? How do my expenses change during the year? How do I check my credit report? SEASONAL SNAPSHOT DEBT LOG Tools if debt is getting in the way.8 The Bureau of Consumer Financial Protection (Bureau) has prepared this material as a resource for the public. This material is provided for educational and information purposes only. It is not a replacement for the guidance or advice of an accountant, certified financial advisor, or otherwise qualified professional. The Bureau is not responsible for the advice or actions of the individuals or entities from which you received the Bureau educational materials. The Bureau’s educational efforts are limited to the materials that the Bureau has prepared. These tools may ask you to provide sensitive information. The Bureau does not collect this information and is not responsible for how your information may be used if you provide it to others. The Bureau recommends that you do not include names, account numbers, or other sensitive information and that users follow their organization’s policies regarding personal information. This booklet references third-party resources or content that consumers may find helpful. The inclusion of links or references to third-party sites does not necessarily reflect the Bureau's endorsement of the third-party, the views expressed on the outside site, or products or services offered on the outside site. The Bureau has not vetted these third- parties, their content, or any products or services they may offer. There may be other possible entities or resources that are not listed that may also serve your needs.",
+      "source": "policy_01.pdf",
+      "page": 3,
+      "chunk_id": "policy_01-p3-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Debts in collection Past-due utilities Installment loan Line of credit Credit card debt Back child support Auto title loan Friends & family Other Student loans Mortgage Past-due rent Gambling debt Other Medical debt Back taxes  Payday loan Past-due fees & fines Auto loan Is debt getting in the way of your goals? My debt picture can help you find a start. What is debt? Debt is money you owe. Whether you took out a loan, used a credit card, or got behind on a bill payment, it’s debt. When debt feels like a barrier to your goals it can be hard to face, but it’s important to remember that you’re not in it alone. These tools can help you take the first step You can: • Use them in any order. • Capture a picture of what you owe, decide which debts to pay first, or set some new goals. • Use them to help get a handle on your payments and cut down on stress from growing debt. The small steps you choose to take can lead to big changes. You can fix this; we can help. You can find other helpful tools in the “Behind on bills? Start with one step” booklet or the full “Your Money, Your Goals” toolkit at cfpb.gov/your-money-your-goals. 1 Look at the board. 2 Use a pen or highlighter to circle the debts you have. 3 Put a star on those that concern you the most. Other ",
+      "source": "policy_01.pdf",
+      "page": 4,
+      "chunk_id": "policy_01-p4-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "A step further If you don’t have all the information you need to complete the debt log, these documents can help you fill in the blanks. Credit report: §§ The amount of your monthly payments §§ The balance (the amount you still owe) §§ Whether you are up-to-date or more than 30 days late §§ Your status, such as owner, co- owner, co-signer, or authorized user. Credit card statement: §§ Payment date §§ Minimum payment §§ Interest rate §§ Balance and payoff date if you continue to make minimum payments Loan or mortgage agreement: §§ Interest rate and fees §§ Payment date §§ Payoff date Court orders: §§ Payment amount §§ Due date §§ Any other terms Billing statements: §§ Past-due amounts §§ Late fees Additional resources For information on your federal student loans, visit the National Student Loan Data System website at nslds.ed.gov. YOUR MONEY, YOUR GOALS This tool will help you: §§ See a full picture of all your debt payments §§ Figure out when you will pay off your debts with your current repayment plan §§ Remember when all your debt payments are due §§ Understand how much money you may be able to put towards paying down debt faster Start with one question: How much do you think you spend on debt payments each month? What you’ll need: ¨ ¨ Loan statements showing: monthly payment amounts, due dates, and interest rates ¨ ¨ Your credit report (you can use the Credit Report tool) TIP: If a debt collector is contacting you, you can use the Dealing with Debt Collectors tool or visit cfpb.gov/debt-collection. DEBT LOG What debts do I owe?",
+      "source": "policy_01.pdf",
+      "page": 5,
+      "chunk_id": "policy_01-p5-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Use this debt log to see what you owe. MY MONTHLY DEBT PAYMENTS OTHER INFORMATION ON MY DEBTS Debt Payment amount Payment due date Up-to- date? Interest rate (%) Total amount left to pay Payoff date or goal Notes - including any fees Total monthly payment amount: $ Think about the types of debt you have: Credit card debt Mortgage or past-due rent Student loan Auto loan Payday loan Friends & family Medical debt Past-due fees & fines 1 List all the debts you have. 2 Fill out the table to see your total monthly debt payment. 3 Circle any debts in collections. Back child support  ",
+      "source": "policy_01.pdf",
+      "page": 6,
+      "chunk_id": "policy_01-p6-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Get free copies of your credit reports §§ Understand what's included in your credit reports §§ Check your credit reports for errors and signs of identity theft §§ Dispute any errors you find Start with one question: When was the last time you reviewed your credit report? Know the facts: Your credit report is a record of some of your bill-paying history, public record information, and prior inquiries by creditors into your credit history. Credit reports may be used by landlords, employers, and lenders. It's important that you get your free credit report once a year to check for any errors. CREDIT REPORT How do I check my credit report? A step further Dispute errors that you find in your credit report. Step 1: Submit a dispute—either online or by mail—to the credit reporting company that provided the report with the error. In the letter, explain the error. Include a copy of your credit report with the incorrect information circled. If you can, include copies (never send originals) of anything that proves there's an error. Step 2: Send a letter to the business or person that provided the incorrect information. Consider including a copy of the portion of your credit report that includes the disputed items. Highlight or circle disputed items to make them easier to identify. Be sure to delete or mark out any personal financial information that’s not related to the dispute. You may also want to include copies of additional supporting documentation. The credit reporting company generally has 30 days to investigate your claim. After the investigation is complete, the company should send you the results within five business days. Additional resources A sample letter template for disputes can be found on the Bureau's website at cfpb.gov/askcfpb/314. Dissatisfied with the outcome of your dispute? You may file a brief statement with the credit reporting company. You can also submit a complaint with the Bureau at cfpb.gov/complaint. The information included in your credit report is the basis for your credit score. To learn more about credit or credit scores, visit cfpb.gov/consumer-tools/ credit-reports-and-scores. If you suspect that you've been the victim of identity theft, visit the Federal Trade Commission's website at identitytheft.gov.",
+      "source": "policy_01.pdf",
+      "page": 7,
+      "chunk_id": "policy_01-p7-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "¨ ¨ Double-check your name (including spelling), Social Security number, current telephone number, and current address. ¨ ¨ Are your previous addresses listed correctly? ¨ ¨ Is your employment history correct? ¨ ¨ Is everything listed in the personal information section correct? ¨ ¨ Is everything listed in the public record section correct? ¨ ¨ Review each item under the credit account (trade account) section. Do these belong to you? Are the accounts listed as “open” currently open? ¨ ¨ Is the status of your accounts accurately described? ¨ ¨ Are there accounts where you are listed as an authorized user, co-signer, or joint owner? Is the listing accurate? ¨ ¨ Are accounts that you closed listed as “closed by the consumer”? Check your credit report at least once a year. You can get a free copy of your credit report at AnnualCreditReport.com or by calling 877.322.8228. This is the only federally authorized source for free credit reports. You can get a free credit report from Equifax, Experian, and TransUnion once every 12 months using AnnualCreditReport.com. TIP: You don't need to pay for credit monitoring to get your credit report. You can monitor your own credit for free by checking each of your nationwide credit reports at least once a year. Many companies promise free credit reports, but they really want you to sign up for credit monitoring services or other products that may come with a cost. Check your credit report to: §§ Look for errors in your credit report and confirm that your report only contains info about you. §§ Fix any errors you find. §§ Guard against identity theft. Errors on your credit reports, or fraud caused by identity theft, can make borrowing more expensive or prevent you from getting credit. Common errors in credit reports include: §§ Accounts that don't belong to you. §§ Incorrect account status, such as “default” or “delinquency,” or incorrect dates of delinquency. §§ Accounts wrongly listed as late, incorrect balances, incorrect credit limits, and closed accounts listed as “open.” §§ Accounts wrongly listed more than once. TIP: Each account should only be reported as “open” by one creditor. Get a free copy of your credit report. Review the information in your credit report. Complete the credit report review checklist.",
+      "source": "policy_01.pdf",
+      "page": 8,
+      "chunk_id": "policy_01-p8-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Find out if your loans are federal or private §§ Identify your loan payback status §§ Determine your eligibility for an income- driven or alternative repayment plan §§ Talk to your loan servicer about enrolling in a more affordable repayment plan Start with one question: What type of student loan(s) do you have? Know your loan type: Federal student loans are loans made or guaranteed by the Department of Education. They usually have names like Direct Loan, Stafford, PLUS, or Perkins. They are the most common type of student loans. Private student loans are any other type of student loans. They can be made by a bank, a credit union, a state agency, or a college or university. They may have names like “alternative” or “institutional” loans. Not sure whether your student loan is federal or private? The National Student Loan Data System, or NSLDS, provides a list of all your federal student loans, including which servicer is handling your account(s). If your loan is not listed in the NSLDS, it is likely a private loan. You can access the NSLDS at nslds.ed.gov. Additional resources Learn more about how you can pay for college or repay student loan debt at cfpb.gov/paying-for-college Keep in mind Switching to a repayment plan with a lower monthly payment often means paying more over the life of your loan. If you have federal loans... Learn more about the total costs on your federal loans with the “Repayment Estimator” at studentloans.gov. Have questions about your federal loans or ready to enroll in a new repayment plan? Call your servicer or visit studentloans.gov. Ask about interest rates or ask if you qualify for other plans. Learn more at studentaid.ed.gov/repay-loans. If you have private loans... To learn more about the total costs or payment plan options, contact your private loan servicer directly. STUDENT LOAN CHECKLIST How do I deal with my student loans?",
+      "source": "policy_01.pdf",
+      "page": 9,
+      "chunk_id": "policy_01-p9-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Reach out to your loan servicer. Contact your loan servicer to find out your repayment status. Then, use this tool to see your options. Get your loan back on track by contacting your collector and asking for a loan rehabilitation plan. Your collector can set affordable payments based on your household income and size. If your private student loan is in default, work with your collector to establish a repayment plan. I don't know my loan repayment status. Your lender may have an alternative payment program that lowers your monthly payments for a limited period of time. Ask for help early to avoid falling further behind. Contact your student loan servicer to find out if you're eligible for an alternative payment program. Your student loan servicer is the company that sends you a bill each month. Their contact information is listed on your monthly bill. Consider changing your monthly payments with a new repayment plan. There is never a fee to change your plan. With the income-driven repayment plans, monthly payments are based on your family size and household income. You do not need to have a job or income to qualify for this payment plan, and may even qualify for a $0 monthly payment. Learn more at studentaid.ed.gov/repay-loans. I'm struggling to keep up. I've missed three or more payments. I've temporarily postponed my payments and am in deferment or forbearance. I've missed my payments for over 270 days and am in default. 1 Mark the circle that describes where you are with your monthly student loan payments. 2 See what options you may be eligible for based on the circle you marked and the type of student loan you have.  WHERE ARE YOU WITH YOUR LOAN REPAYMENT?  WHAT CAN YOU DO? Use this student loan checklist to understand your payback options. MY LOAN IS FEDERAL MY LOAN IS PRIVATE",
+      "source": "policy_01.pdf",
+      "page": 10,
+      "chunk_id": "policy_01-p10-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Set goals to build toward the future you want §§ Take steps to get a handle on debt and achieve your goals §§ Identify resources that can help you §§ Track your progress §§ Pick a payback strategy that works for you Start with one question: What are your goals? Keep in mind: Debt is money you owe. Whether you took out a loan, used a credit card, or got behind on a bill payment, it’s debt. While borrowing money might give you something you want or need today, you might have monthly payments for months or years to come. This can limit your options in the future. DEBT ACTION PLAN What can I do to reach my goals? ¨ ¨ I will use this strategy and will start with these debts: ¨ ¨ I will use this strategy and will start with these debts: A step further If your goal is to reduce your debt, and you can pay more than your scheduled monthly payments, you might want to think about choosing a payback strategy that helps reduce your debt. After you've made all your minimum payments, increase your payment on the smallest debt. After it's paid off, add that amount to your payment on the next smallest debt. After you've made all your minimum payments, increase your payment on the debt that has the highest interest rate. After it's paid off, add that amount to your payment on the next highest-rate debt. Pro: If you have many small debts, you might see progress quickly by reducing the number of debts you owe. Con: If the interest and fees are high on your larger debts, you might pay more overall if you pay off the smaller ones first. Pro: You get rid of the most expensive debt first. By paying off the debts that charge you the highest interest and fees, you get more bang for your buck. Con: You might not feel like you're making progress very quickly, especially if that debt is large. START OFF SMALL HIGHEST INTEREST RATE",
+      "source": "policy_01.pdf",
+      "page": 11,
+      "chunk_id": "policy_01-p11-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Use this debt action plan to make your goals a reality. 1 Consider your goals and how debt could get in the way. 2 Set a goal, make a plan, and consider what resources can help you. What I want to achieve: List steps you'll take Examples: Ask to change due date, pay $20 more on my credit card Resources Include organizations and people that can help you. Date to complete 1 2 3 4 5 What goal is your debt keeping you from reaching?",
+      "source": "policy_01.pdf",
+      "page": 12,
+      "chunk_id": "policy_01-p12-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Think about expenses that led to debt last year §§ Plan for expenses that could lead to debt this year §§ Take action to keep these kinds of expenses from turning into new debt Start with one question: What were your biggest unexpected expenses last year? Keep in mind: Many expenses repeat each month, like utilities, mortgage, rent, or a cell phone bill. Other expenses can vary from month to month and can sometimes lead to debt. These expenses might include: §§ Seasonal car maintenance §§ Back-to-school expenses §§ Insurance or tax payments A step further How can you keep these expenses from becoming debt? Pay cash instead of using credit. Can you pay in cash instead of borrowing money? Save on utility costs. Check to see if you’re eligible for energy assistance or weatherization programs that can help lower your monthly costs. Plan ahead. Are there times of the year you can plan ahead for tighter months? When do you receive or save more money than usual (tax refund, overtime, second job)? Set aside money when you can. You've identified times that you receive or save more money than usual. Now, make a plan for how to use that money to cover these kinds of expenses. This year, when I receive or save I will set aside for $ SEASONAL SNAPSHOT How do my expenses change during the year?",
+      "source": "policy_01.pdf",
+      "page": 13,
+      "chunk_id": "policy_01-p13-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Fill in any quarterly, seasonal, or emergency expenses. Fill in the amounts you owed for each. What expenses do I need to prepare for this year? Fill in when they might occur. DEC Examples: holiday gifts, heating JAN FEB MAR Examples: home repairs, car repairs, taxes APR MAY JUN Examples: summer activities, car insurance bill JUL AUG SEP Examples: back-to-school supplies, new clothes OCT NOV See how seasonal and unexpected expenses led to debt last year. 1 Write down expenses that led to debt last year and the amounts ($) you owed for each. 2 Circle the expenses that could lead to debt again. Then, fill out the column on the right. 3 If your income is seasonal, draw a box around the months you receive money. First, think about last year. Now, think about this year.",
+      "source": "policy_01.pdf",
+      "page": 14,
+      "chunk_id": "policy_01-p14-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Understand the consequences of missing or delaying payments when you can't pay the monthly minimum §§ Figure out the trade-offs in your situation §§ Create a plan to make this month's most important debt payments Start with one question: How do you decide which debts to pay first? What you’ll need: ¨ ¨ Any overdue notices ¨ ¨ Any letters that threaten eviction, foreclosure, repossession, default, or discontinuation of service PRIORITIZING DEBT PAYMENTS Which debts do I prioritize in tight months? A step further Use this monthly snapshot to better understand how much money you can use to pay your debts. It will also help you balance your income, expenses, and debt payments. Subtract your monthly expenses Besides debt payments, examples of monthly expenses might be: §§ Rent and utilities §§ Transportation §§ Education and childcare §§ Cell phone §§ Groceries What's left can be put towards paying debts $ — $ $ How much money do you receive each month? Some sources might be: §§ Primary and second jobs §§ Government programs §§ Disability benefits §§ Financial support Keep in mind Falling behind on secured debt payments can be especially risky. If you miss payments, you can lose things like your car or house. Estimating your monthly spending is a good start. If you want a clearer picture of where your money goes, track your spending for a month using the \"Spending Tracker\" in the Bureau's “Behind on Bills” booklet or “Your Money, Your Goals” toolkit at cfpb.gov/your-money-your-goals.",
+      "source": "policy_01.pdf",
+      "page": 15,
+      "chunk_id": "policy_01-p15-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Weigh the risk of making a late debt payment. First, think about your debts. Ultimately, you're responsible for paying all of your debts on time. But, if you have to delay some payments, think about the order you want to pay them in. Highest priority payments (I'll pay these first) To keep or get a job, I need to pay: ¨ ¨ Auto loan ¨ ¨ Auto title loan ¨ ¨ Obligations I need to pay: ¨ ¨ Court-ordered judgments and obligations such as back child support or past-due fines/court fees ¨ ¨ Lowest priority payments To stay housed and keep utilities on, I need to pay: ¨ ¨ Back rent ¨ ¨ Mortgage ¨ ¨ Past-due utility bills ¨ ¨ TIP: Late mortgage payments or an eviction can make it harder to find a new place to live. Other debts: ¨ ¨ Credit card debt ¨ ¨ Debts in collection ¨ ¨ Loans from friends and family ¨ ¨ Medical debt ¨ ¨ Past-due bills ¨ ¨ Payday loans ¨ ¨ Student loans ¨ ¨ TIP: Credit card companies may raise your interest rates if you pay more than 60 days late. Now, prioritize your payments.",
+      "source": "policy_01.pdf",
+      "page": 16,
+      "chunk_id": "policy_01-p16-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "This tool will help you: §§ Take actions to verify whether the debt is valid §§ Know how to dispute the debt if you do not owe it §§ Know what to do next if you do owe the debt Start with one question: Are debt collectors contacting you? Know your rights: A debt collector cannot: §§ Call repeatedly to harass or abuse you §§ Use obscene language §§ Make a false or misleading statement about what you owe §§ Publish your name for not paying a debt §§ Lie to you If debt collectors harass you, they may be violating the law. Need to submit a complaint? cfpb.gov/complaint Additional resources Have more questions about debt collection? Find Bureau debt collection resources, including sample letters you can send to debt collectors, at cfpb.gov/debt-collection. Having an issue with a debt collector? Submit a complaint with the Bureau at cfpb.gov/complaint. Need help finding a credit counselor? To find a certified credit counselor, visit usa.gov/debt. Need help finding an attorney? To find an attorney in your state who can advise and represent you if you are sued on a debt, visit cfpb.gov/askcfpb/1433. DEALING WITH DEBT COLLECTORS How do I respond to a debt collector? YOUR MONEY, YOUR GOALS",
+      "source": "policy_01.pdf",
+      "page": 17,
+      "chunk_id": "policy_01-p17-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "If a debt collector contacts you, don’t ignore it! My name is My address is I am writing about account number Check all that apply: \u0007I want to ask: \u0007Send me the dates the debt was incurred, and the name and address of the original creditor. I want to dispute this debt because I think: ￼ This is not my debt. ￼ The amount is wrong. ￼ I do not think that you are the right person to pay. ￼ I already paid this debt in full or settled it. ￼ \u0007Other:  Resolve. If the debt is not legitimate, don’t delay in disputing the debt! Send the debt collector a letter (or use the form to the right) disputing the debt immediately. You may lose your ability to dispute the debt if you wait until after a court issues judgment. If the debt is legitimate, don’t despair! At least now you know what you’re dealing with. You still have options: §§ Try to settle with the debt collector for a smaller amount that will fully resolve the account. (You can do this yourself by contacting the collector.) §§ OR, negotiate a payment plan that will give you more time to pay down your debt. §§ OR, pay the debt in full and move on. If you’re sued by a debt collector, be sure to respond to court documents. If you don’t respond, the court will usually assume you agree with what the creditor says, and issue a money judgment against you. You may want an attorney to advise or represent you at the hearing.  Ask for information. If you’re not sure about the debt or the amount, ask for more information (or send a letter or the form to the right). ¨ ¨ Collector’s name and address ¨ ¨ Original creditor’s name and address ¨ ¨ Account number ¨ ¨ Amount owed ¨ ¨ When account became delinquent ¨ ¨ When collector obtained the debt and the amount it was then ¨ ¨ Whether the debt’s statute of limitations has expired (and you can no longer be sued for the debt) ¨ ¨ Documentation proving you’re required to pay ¨ ¨ A copy of the last bill Be cautious. No matter what debt collectors say, you don’t have",
+      "source": "policy_01.pdf",
+      "page": 18,
+      "chunk_id": "policy_01-p18-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "¨ ¨ Amount owed ¨ ¨ When account became delinquent ¨ ¨ When collector obtained the debt and the amount it was then ¨ ¨ Whether the debt’s statute of limitations has expired (and you can no longer be sued for the debt) ¨ ¨ Documentation proving you’re required to pay ¨ ¨ A copy of the last bill Be cautious. No matter what debt collectors say, you don’t have to give sensitive info like your full Social Security or bank account numbers. Keep records. Write down dates, times, and notes for every call. Save everything debt collectors send you and the original copies of anything you send them. These will help if you have a dispute or go to court.",
+      "source": "policy_01.pdf",
+      "page": 18,
+      "chunk_id": "policy_01-p18-c2",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS These resources may help you: §§ Get your mortgage back on track to save your home §§ Manage medical bills §§ Deal with debt §§ Get a response from banks and debt collectors §§ Find a lawyer Start with one question: Is there anything else about your debt you're concerned about? What to do: 1. Add any relevant local resources 2. Photocopy and cut into eight referral cards 3. Keep the cards in your wallet or a handy place Keep in mind Dealing with debt settlement companies can be risky. Some debt settlement companies promise more than they can deliver. Consider all of your options, including working with a nonprofit credit counselor. Certified credit counselors can advise you on managing your money and debts. To learn more, visit cfpb.gov/askcfpb/1451/. Avoid doing business with any company that promises to settle your debt if the company does any of these: §§ tells you to stop communicating with your creditors §§ tells you it can stop debt collection calls and lawsuits §§ charges any fees before it settles your debts §§ guarantees it can make your debt go away §§ guarantees that your unsecured debts can be paid off for pennies on the dollar §§ says it has a “new government program” to bail out personal credit card debt RESOURCE CARDS Who else can I turn to for help?",
+      "source": "policy_01.pdf",
+      "page": 19,
+      "chunk_id": "policy_01-p19-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Need help with rent, mortgage, or utility payments? Need help finding a lawyer? Need help finding a credit counselor? Need help with...? §§ §§ §§ If you think you may be in danger of foreclosure, call the Homeowner's HOPE Hotline: 888.995.HOPE §§ §§ You may qualify for free legal services through legal aid, depending on your income and where you live. Check your state’s Legal Aid Directory visit: cfpb.gov/askcfpb/1549 §§ §§ To find a certified credit counselor, visit: usa.gov/debt §§ §§ §§ Have money questions? Visit cfpb.gov/askcfpb Need help getting a bank or debt collector to respond? Need help with student loan debt? Need help with medical bills? Need help with...? §§ §§ Submit a complaint with the Bureau: cfpb.gov/complaint §§ Contact your state attorney general’s office: naag.org/naag/attorneys- general/whos-my-ag.php §§ §§ To find out more about student debt, visit: cfpb.gov/paying-for-college §§ §§ To find out how to contact your state Medicaid center, visit: medicaid.gov/about- us/contact-us/index.html §§ To find out about a charity care reduction on a hospital bill, contact the hospital §§ §§ §§ §§",
+      "source": "policy_01.pdf",
+      "page": 20,
+      "chunk_id": "policy_01-p20-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "For more information, service providers can refer to the full “Your Money, Your Goals” toolkit online at cfpb.gov/your-money-your-goals If you’re having a problem with a bank account, credit card, student loan, consumer loan, or other financial products or services you can submit a complaint with the Bureau at cfpb.gov/complaint For answers to commonly asked questions you might have about other money matters, visit cfpb.gov/askcfpb Mail Bureau of Consumer Financial Protection P.O. Box 2900, Clinton, IA 52733-2900 Toll-free phone 855.411.2372 Monday–Friday 8:00 a.m.–8:00 p.m. (EST) TTY/TDD phone 855.729.2372 Fax 855.237.2392 Bureau of Consumer Financial Protection",
+      "source": "policy_01.pdf",
+      "page": 22,
+      "chunk_id": "policy_01-p22-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Want credit to work for you? Start with these steps. Your Money, Your Goals Bureau of Consumer Financial Protection",
+      "source": "policy_02.pdf",
+      "page": 1,
+      "chunk_id": "policy_02-p1-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Want credit to work for you? Credit is the ability to borrow money and repay it later. When people talk about having “good” or “bad” credit they’re usually talking about their credit history or scores. Knowing how credit histories, reports, and scores work can help you take steps to build a positive record. That positive record can help you reach your goals by potentially lowering costs for borrowing money and paying deposits on utilities and cell phones. It can also reduce barriers to housing and employment. These tools can help you get started. You can: §§ Figure out where you stand §§ Identify where you want to start §§ Take steps to build or strengthen your credit history You can find other helpful tools in the full “Your Money, Your Goals” toolkit at cfpb.gov/your-money-your-goals.",
+      "source": "policy_02.pdf",
+      "page": 2,
+      "chunk_id": "policy_02-p2-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS The Bureau of Consumer Financial Protection (Bureau) has prepared this material as a resource for the public. This material is provided for educational and information purposes only. It is not a replacement for the guidance or advice of an accountant, certified financial advisor, or otherwise qualified professional. The Bureau is not responsible for the advice or actions of the individuals or entities from which you received the Bureau's educational materials. The Bureau’s educational efforts are limited to the materials that the Bureau has prepared. These tools may ask you to provide sensitive information. The Bureau does not collect this information and is not responsible for how your information may be used if you provide it to others. The Bureau recommends that you do not include names, account numbers, or other sensitive information and that users follow their organization’s policies regarding personal information. This booklet includes links and references to third-party resources or content that consumers may find helpful. The Bureau does not control or guarantee the accuracy of this third-party information. By listing these links and references, the Bureau is not endorsing and has not vetted these third-parties, the views they express, or the products or services they offer. Other entities and resources also may meet your needs. IDENTITY THEFT & FRAUD What do I do if Iʼve been a victim of identity theft? RESOURCE CARDS Who else can I turn to for help? Tools about credit histories, reports, and scores.8 DISPUTING ERRORS How do I get errors in my credit report fixed? CHECKING FOR ERRORS How do I make sure my credit report is accurate? Tool title question placeholder? CREDIT REPORT How do I get a free copy of my credit report? CHOOSING CREDIT Should I use credit to buy this? CREDIT SCORES How can I improve my credit scores? ACTION PLAN What steps can I take to build good credit?",
+      "source": "policy_02.pdf",
+      "page": 3,
+      "chunk_id": "policy_02-p3-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "I have never used credit. I ran into trouble and stopped using credit. I use credit but struggle to keep up with payments. I'm making progress improving my credit. I am using credit and savings to make large purchases.  Education Apartment TIP: Strong credit can be helpful when it comes to getting the things that are most important to you.  Family 1 How are you currently using credit? 3 How could improving your credit help you achieve a goal?  Cell phone  Credit card  Car  Utilities Other  Job 2 Is credit holding you back in any of these areas? My credit snapshot can help you see how credit can work for you.  House",
+      "source": "policy_02.pdf",
+      "page": 4,
+      "chunk_id": "policy_02-p4-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Get free copies of your credit reports §§ Decide when to request your free credit reports §§ Figure out what to do once you receive your reports Start with one question: When was the last time you checked your credit report? Know the facts: Your credit report is a record of some of your bill- paying history, public record information, and inquiries by lenders into your credit history. It does not tell you your credit scores. Credit reports may be used by credit providers, banks, and landlords. It’s important that you get your free credit reports every 12 months and check them for errors. CREDIT REPORT How do I get a free copy of my credit report? Be prepared What will I be asked for when I request my report? You will be asked to provide some information to verify your identity. This includes your Social Security number and previous addresses (if youʼve moved in the last two years). Also, be ready to answer a series of security questions that are meant to be hard for anyone but you to answer, such as: §§ Whatʼs the amount of your monthly mortgage or car payment? §§ What were your previous home addresses? TIP: Each credit reporting company uses different security questions. If you find you can’t answer one company’s questions, try requesting your report from another company. You could also request your report via mail. You can get additional free reports under certain circumstances. Visit cfpb.gov/ askcfpb/5/ for more information. There is more than one kind of report. Your credit report is just one of many different types of “consumer reports.” Other types of consumer reports include banking history reports, background checks, and utility payment reports. To learn more about specialty consumer reports and how to get a copy of them, visit cfpb.gov/askcfpb/1813 Follow the three steps below to make sure that the information included in your report is accurate.  Step 1: Request a free copy of your credit report  Step 2: Read and review your credit report (try the Checking for Errors tool)  Step 3: Dispute any errors that you find in your credit report (try the Disputing Errors tool)",
+      "source": "policy_02.pdf",
+      "page": 5,
+      "chunk_id": "policy_02-p5-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Make a plan to get your credit reports for free each year. ¨ ¨ Iʼll request my reports on three dates ¨ ¨ Iʼll request all three reports on this date Staggering them can help you see if anything is changing throughout the year or if any fraud has occurred. This is a good idea if you're buying something big soon, using credit, so you can correct any errors right away. DATE COMPANY DATE COMPANY Equifax Equifax, Experian, & TransUnion Experian TransUnion ¨ ¨ Online Visit AnnualCreditReport.com and follow directions to request your free credit report. See 'Be prepared' to learn about the security questions you may be asked. ¨ ¨ By mail Download and complete form at AnnualCreditReport.com/ manualRequestForm.action Mail to: Annual Credit Report Request Service P.O. Box 105281 Atlanta, GA 30348-5281 If additional information is needed to process your request, the credit reporting company will contact you by mail. ¨ ¨ By phone Call 877-322-8228 to have a request form mailed to you. TIP: Watch out for websites that offer free credit reports or scores. They may require you to share your personal information or try to sell you products that may not be right for you.  Request a free copy of your credit report. Requesting your free annual credit reports will not cause your credit score to drop. AnnualCreditReport.com is the only federally authorized central source for free credit reports.  Set a date and mark your calendar. You have a right to get a free report from each of the three nationwide credit reporting companies once every 12 months.",
+      "source": "policy_02.pdf",
+      "page": 6,
+      "chunk_id": "policy_02-p6-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS What youʼll need: * * A copy of your credit report (you can use the Credit Report tool to get a free copy) * * A pen or highlighter to mark your report TIP: Use the Disputing Errors tool if you find incorrect info and the Identity Theft & Fraud tool if you suspect that you’ve been a victim of identity theft. CHECKING FOR ERRORS How do I make sure my credit report is accurate? Start with one question: Have you taken a closer look at what’s in your credit report? This tool will help you: §§ Review the information on your credit report §§ Spot errors you may want to dispute and identify other questions you may have Additional resources How do banks, lenders, and credit providers use this information? Companies that look at credit reports believe that how youʼve handled credit in the past is a good predictor of how youʼll handle it in the future. This is why itʼs important to check your reports for errors and get errors you find corrected. How long does negative information stay on your report? In general, negative information (like late or missed payments) can remain on your report for up to seven years. However, there are some exceptions including: §§ Bankruptcy (10 years) §§ Civil suits and judgments, and arrest records (up to 7 years or until the statute of limitations expires) §§ Criminal convictions (never removed) To learn more about negative information on your report, visit cfpb.gov/askcfpb/314/ What do landlords and employers see when they do credit checks and background checks? Some specialty consumer reporting agencies compile information just for landlords to help them decide who they rent to. These agencies collect information such as your name, previous addresses, amount of time at each residence, and payment history records from your past landlords. Employment reports often include credit checks, criminal history information, civil and criminal records­—such as bankruptcy filings and other court documents—and information related to your employment history. To learn more about specialty reports, visit cfpb.gov/ askcfpb/1813/ To learn more about employment records, visit cfpb.gov/askcfpb/1823/",
+      "source": "policy_02.pdf",
+      "page": 7,
+      "chunk_id": "policy_02-p7-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Use this checklist to review the information on your credit report. 1 Use the checklist to review the five sections of your credit report. 2 Highlight or circle things in your credit report that may be errors, that you don't recognize, or that you have questions about. List questions or errors TIP: Beware of companies promising to remove negative information from your credit report. If the information is accurate and current, no one can do this. Is this information in your report correct? Header and identifying information ¨ ¨ My name (including spelling), Social Security number, current telephone number, and current address ¨ ¨ My previous addresses ¨ ¨ My employment history  Public record information ¨ ¨ My money-related public record information (like bankruptcies, judgments, or tax liens) Collection agency account information ¨ ¨ My accounts I’ve had in collections, if any ¨ ¨ The status of each of my accounts Credit account information ¨ ¨ All of the accounts in this section (they may be called trade accounts) belong to me ¨ ¨ The status of each account is listed correctly ¨ ¨ I’m listed accurately on accounts where I’m an authorized user, co-signer, or joint owner ¨ ¨ Accounts I’ve closed are listed as “closed by the consumer”  Inquiries made to your account ¨ ¨ Are all ”inquiries” or times when Iʼve applied for credit and a lender reviewed my credit report correct? To learn more about inquiries, visit: cfpb.gov/askcfpb/1317",
+      "source": "policy_02.pdf",
+      "page": 8,
+      "chunk_id": "policy_02-p8-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Figure out who you should contact to correct errors on your credit report §§ Gather information to dispute the error §§ Get errors corrected so they don't hurt you in the future Start with one question: Did you find any errors in your credit report? Know your rights: Errors on your credit reports, or fraud caused by identity theft, can make borrowing more expensive or prevent you from getting credit in the future. You donʼt have to pay a company to dispute errors for you. You have a legal right to dispute errors yourself for free. DISPUTING ERRORS How do I get errors in my credit report fixed? A step further When will I hear back about my dispute? The company generally has 30 calendar days to investigate your dispute. After the investigation is complete, the credit reporting company should send you the results within five business days. What will happen next? If the dispute results in a business changing the information it furnished or reported to a credit reporting company about you, they must notify the various credit reporting companies. If you filed your dispute with a credit reporting company and they find the information to be inaccurate or incomplete, or that it can’t be verified, the credit reporting company must delete the item or correct the information in your file. They must also notify the company that provided the information about the error. If the error is fixed, you'll receive a copy of your updated report. This will not count as your free annual credit report. Additional resources What if I don't have proof? You can still submit a dispute, but having proof will help you make a better case. If you don't have receipts, contact your bank or prepaid card company for information about payments you've made. Having a problem with credit reporting? You can submit a complaint to the Bureau at cfpb.gov/complaint You can also send the credit reporting company a letter stating you don’t agree with the outcome. The credit reporting company has to clearly note that the information has been disputed and provide your explanation on any future reports.",
+      "source": "policy_02.pdf",
+      "page": 9,
+      "chunk_id": "policy_02-p9-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Use this worksheet to help dispute errors you find in your credit report. 1 Complete one worksheet for each error you find in your credit report. 2 Download the dispute letter template from cfpb.gov/askcfpb/1303 and complete it using the information you write below. 3 Mail your dispute letters to the credit reporting company and the company that provided the information you think is wrong. TIP: You can also submit your dispute online through the credit reporting companyʼs website. Credit report date: Report reference number:  Explain the error.  Request a change.  Gather the proof. What information is inaccurate? Whatʼs inaccurate about it? What are you asking the company to change or remove from your report? What documents (like copies of receipts or letters) can you attach to show that the information is incorrect? TIP: Be as specific as you can. If possible, include dates or names that could help show that the information is inaccurate. §§ §§ §§ §§ §§ TIP: To make it easier to find the items you're disputing, include a copy of the part of your report that has the error marked or circled.",
+      "source": "policy_02.pdf",
+      "page": 10,
+      "chunk_id": "policy_02-p10-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Take steps to build a credit history §§ Learn about products that allow you to enter the credit system and how they work §§ Track your progress Start with one question: How can having a positive credit history help you achieve your goals? Keep in mind: Building and maintaining a strong credit history is important. You can set yourself up for success by choosing the right products and practicing good credit management. Don’t be afraid to ask for help when you need it. Refer to the Resource Cards tool to find additional support. ACTION PLAN What steps can I take to build good credit? Products and services that can help build your credit history Building a credit history takes time. Here are some products or strategies you may want to consider. Use a secured credit card §§ Pay a deposit and borrow money against it §§ Charged interest each month on unpaid balances §§ Where to get it: Banks, credit unions, credit card companies Take out a credit builder loan §§ Lender provides the deposit and locks it in a savings account for you §§ Pay it back over 6 to 24 months §§ Typically receive money from the “loan” when you’re done making payments §§ Where to get it: Banks, credit unions, non-profits Use an unsecured credit card §§ Borrow money up to an approved credit limit amount §§ Must pay at least the monthly minimum until the balance is repaid §§ Charged interest each month on unpaid balances §§ Where to get it: Large retail stores, credit card companies Become an authorized user on a credit card or have someone co-sign your loan §§ Authorized users can make purchases and payments on a credit card already held by someone else §§ Lenders may be willing to extend credit to someone without a credit history if there is a co-signer with a good credit history §§ Payment activity typically appears on authorized users’ and co-signers’ credit reports Report less-traditional payment data §§ Some companies provide a way for consumers to have their payments (such as rent or cell phone) reported to credit reporting companies Keep in mind Not all products and services will be right for your situation, so",
+      "source": "policy_02.pdf",
+      "page": 11,
+      "chunk_id": "policy_02-p11-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "to someone without a credit history if there is a co-signer with a good credit history §§ Payment activity typically appears on authorized users’ and co-signers’ credit reports Report less-traditional payment data §§ Some companies provide a way for consumers to have their payments (such as rent or cell phone) reported to credit reporting companies Keep in mind Not all products and services will be right for your situation, so research them before choosing one. Whichever option you choose, check that your payments will appear on your credit report. Fees and conditions may apply, and you will be legally responsible for making payments as stated in the card or loan agreement.",
+      "source": "policy_02.pdf",
+      "page": 11,
+      "chunk_id": "policy_02-p11-c2",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Create an action plan to build good credit. 1 Consider what you want to achieve and how credit could help. 2 Make a plan, choose a product, and consider what resources can help you. 3 Choose good habits you want to establish. What I want to achieve: Steps to build good credit Resources (Organizations, people, or tools that can help) Date to complete  Get and review my credit report ¨ ¨ Make sure information in the report is accurate ¨ ¨ Dispute any errors on my credit report  Research credit building options and choose one (starting with information on the back).  Establish good habits for managing and paying bills, credit cards, and loans ¨ ¨ Check my credit limit so I can keep my balance well below that limit ¨ ¨ Set up alerts for my payment dates ¨ ¨ Put my monthly payment due dates in my calendar ¨ ¨",
+      "source": "policy_02.pdf",
+      "page": 12,
+      "chunk_id": "policy_02-p12-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Understand the factors that influence your credit scores §§ Identify things you can do to improve the credit history that’s behind your credit scores §§ Learn how to access your credit scores §§ Find products that will help you build your credit history responsibly Know the facts: A credit score is a number that predicts how likely you are to pay back a loan on time. Companies use various mathematical formulas to create scores from the information in your credit report. Higher scores reflect a better loan paying history and generally make you eligible for lower interest rates. Start with one question: What is your credit score goal? Keep in mind Knowing what’s in your credit report and disputing errors is more important to building your credit history than getting a credit score. A credit score may be a good snapshot of your credit standing, but it can’t tell you all you need to know before you apply for a loan. Pay attention to negative infor­ mation, like judgments, evictions, bankruptcies, liens, or accounts in collections. Submit a dispute to credit reporting companies if any­ thing is incorrect or listed multiple times on your credit report. Not sure where to find your credit scores? §§ Check your credit card or other loan statement. Many major credit card companies and some other companies provide free credit scores to their customers. §§ Talk to a nonprofit financial counselor, housing counselor, or coach. To find one, visit cfpb.gov/askcfpb/316. Can’t find your scores this way? §§ Use an online credit score service. Be sure you know what you’re signing up for, how much it really costs, and if they’ll use your information to sell products to you. §§ Buy a score. Keep in mind that this might be what’s called an “educational” score and it may be different from the score a lender uses to make credit decisions. There is no “one” credit score. There are many scores and scoring formulas available to you and lenders. To learn more about different credit scores and where they come from, visit files.consumerfinance.gov/f/ documents/201702_cfpb_credit- score-explainer.pdf TIP: A limited credit history can make it very difficult for a lender to calculate a score for you, and make it",
+      "source": "policy_02.pdf",
+      "page": 13,
+      "chunk_id": "policy_02-p13-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "it may be different from the score a lender uses to make credit decisions. There is no “one” credit score. There are many scores and scoring formulas available to you and lenders. To learn more about different credit scores and where they come from, visit files.consumerfinance.gov/f/ documents/201702_cfpb_credit- score-explainer.pdf TIP: A limited credit history can make it very difficult for a lender to calculate a score for you, and make it difficult for you to get a loan or other type of credit. There are a number of products considered helpful in building a credit history. See the Action Plan tool to learn more. Building and improving your credit history and scores can be complicated. Ask for help when you need it. Iʼll reach out to the following financial coach or counselor: CREDIT SCORES How can I improve my credit scores?",
+      "source": "policy_02.pdf",
+      "page": 13,
+      "chunk_id": "policy_02-p13-c2",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "What goes into my credit score I’ll make it a habit to: Notes  Payment track record (Most influence on score) Do you make loan payments and pay bills on time? Often Rarely Sometimes ¨ ¨ Pay on time, even if it means I can only make the minimum payment ¨ ¨ Set up text alerts for my payment dates ¨ ¨ Request a new due date so it matches when I receive my income or benefits  Balances Do you have a low balance on your credit cards? Often Rarely Sometimes ¨ ¨ Try to pay off my credit card balances each month, if I have them ¨ ¨ Make more than the minimum payment on loans and credit cards when I can  Use of available credit Do you get close to your credit limit or “max out”? Rarely Often Sometimes ¨ ¨ Review my credit limit and keep my use well below it. Many experts advise using less than 30% of your limit ¨ ¨ Pay cash for purchases under $20  Types of credit and length of history Do you have experience using more than one type of credit, like a mortgage, student or auto loan, and credit card? A lot A little Some ¨ ¨ The longer I have my accounts and pay them on time, the more it helps my credit score ¨ ¨ Talk to a financial coach or counselor about whether opening a new account may be right for me 1 Consider what goes into your credit score and answer each question. 2 Choose strategies for improving your scores that you can try now. Complete this worksheet to see whatʼs behind your credit scores.",
+      "source": "policy_02.pdf",
+      "page": 14,
+      "chunk_id": "policy_02-p14-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Think about upcoming purchases that may involve using credit to borrow money §§ Weigh the costs and risks of using credit and make an informed decision about your purchase §§ Be on the lookout for common red flags or suspicious offers Start with one question: What are you thinking about buying? What youʼll need: * * Any documents or information you have on the loan or credit card you plan to use, like the amount you owe, your monthly payment amount, interest rates, and fees CHOOSING CREDIT Should I use credit to buy this? A step further Use this monthly snapshot to balance your income, expenses, debt payments, and savings. This can help you better understand how much money you can use each month to pay for this purchase. You may want to leave room for unexpected expenses. If you'd like to track your income and expenses, check out the Bureau's Behind on Bills booklet.  How much money do you receive each month? Some sources might be: primary and second jobs, government programs, disability benefits, other financial support   Subtract your monthly expenses Examples of monthly expenses might be: rent and utilities, transportation, education and childcare, cell phone, debt payments, groceries   What's left can be put towards this purchase and unexpected expenses  Look for red flags When you shop for financial products and services, you can only make a decision if you have the information you need. Take a closer look at the offer if: §§ You’re being urged to make a big purchase immediately or talked into taking out loans you don’t want or can’t afford §§ No one gives you clear information in writing—even when you ask for it §§ You’re asked to sign a contract with spaces to be filled in later TIP: If you are concerned about possible red flags or just want more time to make a decision, feel free to tell salespeople: “I don’t make financial decisions without first checking with my . I’ll contact you if I’m still interested.”",
+      "source": "policy_02.pdf",
+      "page": 15,
+      "chunk_id": "policy_02-p15-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Weigh the benefits, costs, and risks before using credit.  Think about your purchase and its benefits.  Review the costs of using credit. Weigh the risks of using credit. What are you thinking about buying? What will this help you do or accomplish? How much does it cost? How much can I pay for with savings? What fees or interest rate are you paying? or How long will you need to make payments? What is your estimated monthly payment? TIP: If you don't know what your payment will be, you can use an online loan or credit card calculator to help you estimate it. Can you comfortably make this payment on time each month? ¨ ¨ Yes ¨ ¨ No ¨ ¨ Iʼm not sure What are the consequences of not making your payments? ¨ ¨ I could lose my ¨ ¨ My interest rate could be increased to ¨ ¨ I could be charged additional interest and fees ¨ ¨ My monthly minimum payment may increase ¨ ¨ Other: Make a decision ¨ ¨ I'll hold off until ¨ ¨ I'm going to use from savings and/or of credit         ",
+      "source": "policy_02.pdf",
+      "page": 16,
+      "chunk_id": "policy_02-p16-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS IDENTITY THEFT & FRAUD What do I do if Iʼve been a victim of identity theft? This tool will help you: §§ Figure out what you need to do to recover from identity theft or fraud §§ Find resources that can help you fix the situation and protect your identity §§ Report the identity theft to the FTC Start with one question: Do you think someone has your information or has tried to use it? Know the facts: Identity theft occurs when someone steals and uses your personal information without your permission, such as your name, Social Security number, or credit card number. To learn more about identity theft and what to do next, visit identitytheft.gov A step further Contact the police to report identity theft if: §§ You know the identity thief, or have other information that could help a police investigation §§ An identity thief used your name in a traffic stop or any encounter with police, or §§ A lender, debt collector, or someone else affected by the identity theft insists that you produce a police report If you choose to file a police report, take: §§ A copy of your FTC Identity Theft Report §§ A government-issued photo ID §§ Proof of your address §§ Any other proof you have of the theft (like bills or IRS notices) §§ FTCʼs memo to law enforcement available at identitytheft.gov Ask for a copy of the police report to provide to lenders or debt collectors who may request it. Freeze them out. In addition to placing a fraud alert you can also place a free “security freeze” on your credit report. This generally prevents others from opening new accounts in your name, until you lift the freeze. A freeze helps prevent identity thieves from opening fraudulent accounts in your name. This also means you won’t be able to apply for credit as easily if you were planning to open a new account or apply for a loan. You must contact each of the nationwide credit reporting companies (Equifax, Experian, and TransUnion) to freeze your account. You will have to contact them to lift the freeze before you can apply for credit again. There is no charge to lift a freeze. Protect your identity. Keep an",
+      "source": "policy_02.pdf",
+      "page": 17,
+      "chunk_id": "policy_02-p17-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "be able to apply for credit as easily if you were planning to open a new account or apply for a loan. You must contact each of the nationwide credit reporting companies (Equifax, Experian, and TransUnion) to freeze your account. You will have to contact them to lift the freeze before you can apply for credit again. There is no charge to lift a freeze. Protect your identity. Keep an eye out for identity theft by reading your statements from credit card companies, banks, and credit unions. Also, check your credit reports regularly for suspicious activity. To learn more about checking your credit reports, try the Credit Report tool.",
+      "source": "policy_02.pdf",
+      "page": 17,
+      "chunk_id": "policy_02-p17-c2",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "Take action if youʼve been a victim of identity theft or fraud. TIP: With a fraud alert, companies must take reasonable steps to verify your identity before approving new or additional credit. An initial fraud alert protects you for at least one year, an extended alert for seven.  First, call the companies where fraud occurred.  Report the theft to the Federal Trade Commission.  Then, place a fraud alert on your credit report. What youʼll need: ¨ ¨ Account or credit card numbers, if you know them ¨ ¨ Log-in information for your accounts if you want to contact them through their websites. Remember, the companies will never ask you for this information over the phone. What youʼll need: ¨ ¨ Type of information stolen and how that information was used ¨ ¨ Your personal information (including name, birthdate, and address) ¨ ¨ Any information available on the person who stole your identity ¨ ¨ Additional information on actions youʼve already taken What youʼll need: ¨ ¨ Your username and password or credit file information for Equifax, Experian, or TransUnion ¨ ¨ Proof of your identity (like your Social Security number) What to do: ¨ ¨ Explain that your identity was stolen ¨ ¨ Ask them to close the accounts or remove fraudulent charges ¨ ¨ Change usernames, passwords, and PIN numbers for your accounts TIP: Consider changing your passwords for other accounts that may have also been affected, like your email account or online bank accounts. What to do: ¨ ¨ Visit identitytheft.gov to complete an “Identity Theft Report,” which is your official statement about the crime. ¨ ¨ Order your credit reports from all three nationwide credit reporting companies using the free website annualcreditreport.com. If you have already requested your three free reports in the last year, you are also entitled to request additional reports if you have placed a fraud alert. What to do: You need to contact only one of the big three consumer reporting companies online or by phone to place an alert. §§ Equifax: Call 1-800-685-1111 or visit alerts.equifax.com §§ Experian: Call 1-888-397-3742 or visit experian.com §§ TransUnion: Call 1-800-680-7289 or visit fraud.transunion.com",
+      "source": "policy_02.pdf",
+      "page": 18,
+      "chunk_id": "policy_02-p18-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "YOUR MONEY, YOUR GOALS This tool will help you: §§ Find resources that can help you based on your unique situation and needs Start with one question: Is there anything else youʼre concerned about? What to do: 1. Identify which resources are relevant to you 2. Add any relevant local resources 3. Keep this list in a handy place RESOURCE CARDS Who else can I turn to for help? A step further Protect yourself from companies promising a quick solution to settle your debt. If you are considering using a debt settlement company, avoid doing business with companies that: §§ Charge any fees before they settle your debt §§ Tout a “new government program” to bail out personal credit card debt §§ Guarantee to you that they can make the debt go away §§ Tell you to stop communicating with creditors §§ Tell you it can stop all debt collection calls and lawsuits §§ Guarantee that the unsecured debts can be paid off for pennies on the dollar",
+      "source": "policy_02.pdf",
+      "page": 19,
+      "chunk_id": "policy_02-p19-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": " Iʼm a servicemember  Iʼm a minor or have been in foster care  Iʼm a student or have student loans  I’m an older person or a caregiver §§ §§ To learn more about fraud protection for servicemembers, visit: files.consumerfinance. gov/f/201508_cfpb_ fraud-protection-tools- to-help-safeguard- servicemembers.pdf §§ To help protect minors from credit issues, visit: cfpb.gov/askcfpb/1271 §§ To help protect foster care youth from credit issues, visit: files.consumerfinance. gov/f/201405_cfpb_tipsheet_ youth-foster-care-good- credit.pdf §§ §§ §§ To learn more about your options for repaying student loans, visit: cfpb.gov/paying-for- college/repay-student-debt §§ §§ To find local services for older people, visit eldercare.acl.gov §§ To find resources about financial exploitation and scams see cfpb.gov/olderamericans  I am incarcerated or re-entering my community  Iʼm a person with a disability  I have additional credit questions  Need help with...? §§ §§ Learn more about protecting credit while in the criminal justice system in the \"Focus on Reentry\" companion guide: cfpb.gov/your- money-your-goals/ companion-guides/ §§ §§ §§ To find credit resources, see our companion guide for people with disabilities: cfpb.gov/your-money-your- goals/companion-guides/ §§ §§ To find a nonprofit credit counselor, visit: justice.gov/ust/list-credit- counseling-agencies- approved-pursuant-11- usc-111 §§ To find financial tools in other languages, visit: cfpb.gov/language §§ §§ §§ Have money questions? Visit: cfpb.gov/askcfpb",
+      "source": "policy_02.pdf",
+      "page": 20,
+      "chunk_id": "policy_02-p20-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "About the Bureau The Bureau of Consumer Financial Protection regulates the offering and provision of consumer financial products and services under the Federal consumer financial laws, and educates and empowers consumers to make better informed financial decisions. Learn more at consumerfinance.gov",
+      "source": "policy_02.pdf",
+      "page": 21,
+      "chunk_id": "policy_02-p21-c1",
+      "kind": "document",
+      "figure_id": null
+    },
+    {
+      "text": "For more information, service providers can refer to the full ”Your Money, Your Goals” toolkit online at cfpb.gov/your-money-your-goals For answers to commonly asked questions you might have about other money matters, visit cfpb.gov/askcfpb If youʼre having a problem with a bank account, credit card, student loan, consumer loan, credit reporting, or other financial products or services you can submit a complaint with the Bureau at cfpb.gov/complaint Mail Bureau of Consumer Financial Protection P.O. Box 2900, Clinton, IA 52733 Toll-free phone 855-411-2372 Monday–Friday 8:00 a.m.–8:00 p.m. (EST) TTY/TDD phone 855-729-2372 Bureau of Consumer Financial Protection",
+      "source": "policy_02.pdf",
+      "page": 22,
+      "chunk_id": "policy_02-p22-c1",
+      "kind": "document",
+      "figure_id": null
+    }
+  ]
+}

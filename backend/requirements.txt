@@ -1,0 +1,10 @@
+Flask>=3.1,<4
+python-dotenv>=1.0,<2
+PyMuPDF>=1.25,<2
+sentence-transformers>=5.0,<6
+faiss-cpu>=1.10,<2
+numpy>=2.0,<3
+openai>=2.0,<3
+crewai>=1.15,<2
+gunicorn>=23,<24
+pytest>=8.0,<9

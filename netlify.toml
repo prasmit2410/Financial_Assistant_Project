@@ -1,0 +1,4 @@
+[build]
+  base = "frontend"
+  command = "python3 build.py"
+  publish = "dist"

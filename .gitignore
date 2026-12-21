@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+/data/index/
+/data/figure_summaries/
+.cache/
+backend/.cache/
+frontend/dist/
+DEPLOYMENT_GUIDE.md
+FREE_DEPLOYMENT_GUIDE.md
+.agent_harnesses.json
+GEN AI.pdf
